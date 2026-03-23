@@ -13,6 +13,7 @@
       <TextBlock Name="ErrorLenght"></TextBlock>
       <TextBlock Name="ErrorG"></TextBlock>
       <TextBlock Name="ErrorPasNO"></TextBlock>
+      <TextBlock Name="ErrorPROB"></TextBlock>
       <Button Height="30" Width="250" HorizontalAlignment="Center" HorizontalContentAlignment="Center" Content="Зарегистрироваться" Click="Button_OnClick_SavePassword"/>
       <TextBlock Name="Valid"></TextBlock>
   </StackPanel>
